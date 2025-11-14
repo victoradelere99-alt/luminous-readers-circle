@@ -14,3 +14,7 @@
 ## Completed Features
 
 (None yet)
+
+## Recent Updates
+
+- [x] Update JotForm link to https://form.jotform.com/253167811428560

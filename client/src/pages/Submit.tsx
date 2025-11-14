@@ -100,17 +100,17 @@ export default function Submit() {
             {/* Embedded JotForm */}
             <div className="bg-white border border-slate-200 rounded-lg overflow-hidden">
               <iframe
-                id="JotFormIFrame-253066056735560"
+                id="JotFormIFrame-253167811428560"
                 title="Luminous Readers Circle Submission Form"
                 onLoad={() => {
-                  const el = document.getElementById("JotFormIFrame-253066056735560");
+                  const el = document.getElementById("JotFormIFrame-253167811428560");
                   const src = el?.getAttribute("src");
                   const iframeParent = el?.parentElement;
                   if (window.location.href === window.parent.location.href) {
                     iframeParent?.classList.add("show-non-iframe-message");
                   }
                 }}
-                src="https://form.jotform.com/253066056735560"
+                src="https://form.jotform.com/253167811428560"
                 style={{
                   minWidth: "100%",
                   height: "700px",
@@ -132,7 +132,7 @@ export default function Submit() {
                     window.handleIFrameMessage = function(e) {
                       if (typeof e.data === 'object') { return; }
                       var args = e.data.split(":");
-                      if (args.length > 2) { iframe = document.getElementById("JotFormIFrame-" + args[(args.length - 1)]); } else { iframe = document.getElementById("JotFormIFrame"); }
+                      if (args.length > 2) { iframe = document.getElementById("JotFormIFrame-" + args[(args.length - 1)]); } else { iframe = document.getElementById("JotFormIFrame-253167811428560"); }
                       if (!iframe) { return; }
                       switch (args[0]) {
                         case "scrollIntoView":
